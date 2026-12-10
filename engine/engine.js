@@ -7,7 +7,7 @@
     return;
   }
 
-  const DATA_URL = "https://raw.githubusercontent.com/sspeth000/GothamChessManipulator/main/data/motion.json";
+  const DATA_URL = "https://raw.githubusercontent.com/sspeth000/GothamChessManipulator/main/data/GothamChessManipulator-motion.json";
   const state = {
     active: false,
     raf: 0,
@@ -134,7 +134,7 @@
     if (state.status) {
       state.status.textContent = state.data
         ? "MP4-derived motion data loaded"
-        : "Procedural preview · waiting for motion.json";
+        : "Procedural preview · waiting for GothamChessManipulator-motion.json";
     }
     state.raf = requestAnimationFrame(animate);
   }
