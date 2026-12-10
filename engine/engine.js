@@ -230,5 +230,4 @@
 
   window[KEY] = { start, stop, toggle };
   window.GothamChessManipulator = window[KEY];
-  start();
 })();
