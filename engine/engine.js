@@ -43,7 +43,7 @@
     heading.style.cssText = "font-weight:700;margin-bottom:6px";
 
     const status = document.createElement("div");
-    status.textContent = "Starting engine…";
+    status.textContent = "Loading source MP4…";
     status.style.cssText = "color:#bbb;font-size:11px;margin-bottom:9px";
     state.status = status;
 
@@ -63,11 +63,11 @@
     });
     video.addEventListener("error", () => {
       const code = video.error?.code || "unknown";
-      setStatus("MP4 failed to load (media error " + code + "). Check that data/source.mp4 exists in the repo.");
+      setStatus("MP4 failed (media error " + code + "). Confirm data/source.mp4 exists.");
     });
 
     const note = document.createElement("div");
-    note.textContent = "Loading the source video only. Page-pixel processing is not active yet.";
+    note.textContent = "Step 1 test: source video loading only. Pixel processing comes next.";
     note.style.cssText = "color:#999;font-size:10px;margin-bottom:9px";
 
     const close = document.createElement("button");
@@ -110,5 +110,4 @@
 
   window[KEY] = { start, stop, toggle };
   window.GothamChessManipulator = window[KEY];
-  start();
 })();
